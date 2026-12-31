@@ -5,10 +5,10 @@ Build compilada de testes (**versão completa atual — 3 andares, 6 finais, sin
 ## Como baixar e jogar
 
 1. Abra a aba **[Releases](../../releases/latest)** deste repositório.
-2. Baixe o arquivo SCP_SlothProtocol-v0.1.2-win64.zip.
-3. **Extraia todo o conteúdo do .zip** para uma pasta no seu PC (não rode direto de dentro do .zip).
-4. Execute **SCP_SlothProtocol.exe** (mantenha SCP_SlothProtocol.pck na mesma pasta).
-   - *Nota do Windows:* como a build de teste ainda não tem assinatura digital, o Windows SmartScreen pode avisar na primeira abertura. Clique em **Mais informações → Executar assim mesmo**.
+2. Baixe o arquivo único **SCP_SlothProtocol.exe** (não precisa extrair .zip).
+3. Coloque em uma pasta comum (ex.: Jogos\SCP_SlothProtocol\) e dê dois cliques para jogar.
+   - *Nota do Windows/navegador:* como a build de teste ainda não tem assinatura digital, o navegador pode pedir para confirmar (**Manter**) e o Windows SmartScreen pode avisar na primeira abertura (**Mais informações → Executar assim mesmo**).
+4. **Atualização automática:** a partir da **0.1.3**, o próprio jogo verifica novas versões ao abrir o menu principal e atualiza o .exe sozinho com 1 clique.
 
 ## Controles básicos
 
