@@ -35,7 +35,15 @@ O jogo não usa DRM.
 - SCP-1984 is based on "SCP-1984" by "Jack Ike": https://scp-wiki.wikidot.com/scp-1984
 - SCP-2888 is based on "SCP-2888" by "Dino--Draws": https://scp-wiki.wikidot.com/scp-2888
 - SCP-5798 is based on "SCP-5798" by "J Dune": https://scp-wiki.wikidot.com/scp-5798
+- SCP-372 is based on "SCP-372" by "Sylocat": https://scp-wiki.wikidot.com/scp-372
+- SCP-745 is based on "SCP-745" by "Sorts": https://scp-wiki.wikidot.com/scp-745
+- SCP-3199 is based on "SCP-3199" by "bittermixin": https://scp-wiki.wikidot.com/scp-3199. The page's image was not used.
+- SCP-058 is based on "SCP-058", unknown author (as recorded by the wiki): https://scp-wiki.wikidot.com/scp-058
+- The victims in the SCP-096 dormitory (`corpo_decepado_*`, `restos_frenesi_*`) are original models inspired by "SCP-096".
+- SCP-1507 is based on "SCP-1507" by "Anonymous" (as recorded by the wiki), rewritten by "Rex Atlas": https://scp-wiki.wikidot.com/scp-1507
+- SCP-087-1 (`scp_087_1`) is based on "SCP-087" and "Document 087-I" by "Zaeyde": https://scp-wiki.wikidot.com/scp-087, https://scp-wiki.wikidot.com/document-087-i. The shadow under the face is an adaptation made for this game.
 - **Pesquisador da Fundação** (`pesquisador_npc`): conceito coletivo da SCP Wiki, sem um autor único indicado aqui. Fonte: https://scpwiki.com/. Modelo, textura e animações próprios, sem logo.
+- **Cinemáticas dos seis finais** (`cinematicas/cin_final1_insurgencia` a `cinematicas/cin_final6_heliponto`): juntam modelos já listados aqui (Classe-D, MTF, SCP-079, SCP-268, SCP-860 e SCP-860-2; valem os créditos de cada um) com cenários próprios. A **Insurgência do Caos** do Final 1 é conceito coletivo da SCP Wiki, sem um autor único indicado aqui. Fonte: https://scpwiki.com/. Desenho próprio, sem emblema.
 
 Guia de licença da wiki: https://scp-wiki.wikidot.com/licensing-guide
 
