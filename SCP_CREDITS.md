@@ -40,10 +40,22 @@ O jogo não usa DRM.
 - SCP-3199 is based on "SCP-3199" by "bittermixin": https://scp-wiki.wikidot.com/scp-3199. The page's image was not used.
 - SCP-058 is based on "SCP-058", unknown author (as recorded by the wiki): https://scp-wiki.wikidot.com/scp-058
 - The victims in the SCP-096 dormitory (`corpo_decepado_*`, `restos_frenesi_*`) are original models inspired by "SCP-096".
+- SCP-970 (`sala_970`) is based on "SCP-970" by "Freudian": https://scp-wiki.wikidot.com/scp-970
 - SCP-1507 is based on "SCP-1507" by "Anonymous" (as recorded by the wiki), rewritten by "Rex Atlas": https://scp-wiki.wikidot.com/scp-1507
 - SCP-087-1 (`scp_087_1`) is based on "SCP-087" and "Document 087-I" by "Zaeyde": https://scp-wiki.wikidot.com/scp-087, https://scp-wiki.wikidot.com/document-087-i. The shadow under the face is an adaptation made for this game.
+- SCP-4975 is based on "SCP-4975" by "Scented_Shadow": https://scp-wiki.wikidot.com/scp-4975
+- SCP-303 is based on "SCP-303" by "AJAlkaline": https://scp-wiki.wikidot.com/scp-303
+- SCP-932 is based on "SCP-932" by "minmin": https://scp-wiki.wikidot.com/scp-932
+- SCP-022 is based on "SCP-022" by "DrSevere": https://scp-wiki.wikidot.com/scp-022
+- SCP-529 is based on "SCP-529", author unknown: https://scp-wiki.wikidot.com/scp-529
+- SCP-330 is based on "SCP-330" by "Dr Kondraki": https://scp-wiki.wikidot.com/scp-330
+- SCP-1025 is based on "SCP-1025" by "Lasergoose": https://scp-wiki.wikidot.com/scp-1025
+- SCP-3085 is based on "SCP-3085" by "Uncle Nicolini and SecretCrow": https://scp-wiki.wikidot.com/scp-3085
+- SCP-354 is based on "SCP-354" by "Dave Rapp": https://scp-wiki.wikidot.com/scp-354
+- SCP-895 is based on "SCP-895" by "Aelanna": https://scp-wiki.wikidot.com/scp-895
 - **Pesquisador da Fundação** (`pesquisador_npc`): conceito coletivo da SCP Wiki, sem um autor único indicado aqui. Fonte: https://scpwiki.com/. Modelo, textura e animações próprios, sem logo.
 - **Cinemáticas dos seis finais** (`cinematicas/cin_final1_insurgencia` a `cinematicas/cin_final6_heliponto`): juntam modelos já listados aqui (Classe-D, MTF, SCP-079, SCP-268, SCP-860 e SCP-860-2; valem os créditos de cada um) com cenários próprios. A **Insurgência do Caos** do Final 1 é conceito coletivo da SCP Wiki, sem um autor único indicado aqui. Fonte: https://scpwiki.com/. Desenho próprio, sem emblema.
+- **Cinemática do Final 7** (`cinematicas/cin_final7_loucura`): junta a Classe-D, já listada aqui, com um segurança, um enfermeiro e um cenário próprios. A ala psiquiátrica da Fundação é conceito coletivo da SCP Wiki, sem um autor único indicado aqui. Fonte: https://scpwiki.com/.
 
 Guia de licença da wiki: https://scp-wiki.wikidot.com/licensing-guide
 
@@ -58,6 +70,7 @@ Guia de licença da wiki: https://scp-wiki.wikidot.com/licensing-guide
 
 - Autoria do SCP-131: a wiki não informa o autor na página lida. Conferir de novo.
 - Autoria do SCP-079: a wiki registra como "Unknown Author". Conferir de novo.
+- Autoria do SCP-529: a wiki registra como "Unknown Author". Conferir de novo.
 - Autoria do SCP-860: nem a página do artigo nem a tabela de atribuição da wiki dão o autor. Os créditos dos modelos em
   `assets/models/scp` citam "Enma Ai", sem confirmação. Resolver antes de publicar.
 - Vozes em `audio/voz/`: o `edge-tts` usa um serviço da Microsoft sem contrato. Falta confirmar se elas podem ir em um jogo

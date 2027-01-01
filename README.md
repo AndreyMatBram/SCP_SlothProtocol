@@ -1,6 +1,6 @@
 # SCP: Sloth Protocol (Fuga da Contenção)
 
-Build compilada de testes (**versão completa atual — 4 andares, 6 finais com cinemáticas, 3 dificuldades, single-player e multiplayer 2–4 jogadores**) para Windows 64-bit.
+Build compilada de testes (**versão completa atual — 4 andares, 7 finais com cinemáticas (incluindo variações de Ogiva, Pacto 079 e Loucura), 3 dificuldades, single-player e multiplayer 2–4 jogadores**) para Windows 64-bit.
 
 ## Como baixar e jogar
 
